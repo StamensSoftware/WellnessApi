@@ -1,0 +1,32 @@
+{
+  "profiles": {
+    "http": {
+      "commandName": "Project",
+      "environmentVariables": {
+        "CORE_ENVIRONMENT": "Development  "
+      },
+      "dotnetRunMessages": true,
+      "applicationUrl": "http://localhost:5232"
+    },
+    "https": {
+      "commandName": "Project",
+      "environmentVariables": {
+        "CORE_ENVIRONMENT": "Development"
+      },
+      "dotnetRunMessages": true,
+      "applicationUrl": "https://localhost:7188;http://localhost:5232"
+    },
+    "Profile 1": {
+      "commandName": "Project",
+      "environmentVariables": {
+        "CORE_ENVIRONMENT": "Development"
+      },
+      "dotnetRunMessages": true,
+      "applicationUrl": "http://localhost:5232"
+    },
+    "Profile 2": {
+      "commandName": "Executable"
+    }
+  },
+  "$schema": "https://json.schemastore.org/launchsettings.json"
+}
